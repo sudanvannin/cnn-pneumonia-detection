@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Outputs e modelos treinados (muito grandes para o GitHub)
+output/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+
+# Dataset (muito grande para o GitHub)
+dataset/
+data/
+*.jpg
+*.jpeg
+*.png
+*.dcm
+
+# Logs
+*.log
+logs/
+
+# Google Drive
+drive/
+
