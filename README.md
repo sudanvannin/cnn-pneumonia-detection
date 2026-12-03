@@ -23,7 +23,7 @@ Este trabalho investiga a aplicação de técnicas de Deep Learning para auxilia
 ## 🗂️ Estrutura do Projeto
 
 ```
-tcc1/
+cnn-pneumonia-detection/
 ├── Tcc1.ipynb              # Notebook principal com o experimento
 ├── tcc1.pdf                # Documento do TCC
 ├── README.md               # Este arquivo
@@ -48,13 +48,13 @@ O dataset utilizado é baseado em radiografias torácicas pediátricas:
 - **Teste**: 624 imagens
 - **Classes**: NORMAL e PNEUMONIA
 
-> **Nota**: O dataset não está incluído neste repositório. Para reproduzir os experimentos, você precisará baixar o dataset Chest X-Ray Images (Pneumonia) do Kaggle.
+> **Nota**: O dataset não está incluído neste repositório. Para reproduzir os experimentos, baixe o dataset [Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) do Kaggle.
 
 ## 🚀 Como Executar
 
 ### Pré-requisitos
 
-- Python 3.8+
+- Python 3.9+
 - GPU recomendada (mas não obrigatória)
 - Google Colab (recomendado) ou ambiente local
 
@@ -94,7 +94,7 @@ jupyter notebook Tcc1.ipynb
 
 Ajuste a variável `BASE_DRIVE_PATH` no notebook para apontar para o diretório local do dataset.
 
-## Metodologia
+## 🔬 Metodologia
 
 ### Transfer Learning
 
@@ -116,7 +116,7 @@ Utilizamos transfer learning com modelos pré-treinados na ImageNet:
 - F1-Score
 - AUC-ROC (Area Under the Curve)
 
-##  Resultados Detalhados
+## 📊 Resultados Detalhados
 
 ### Evolução do Modelo ResNet50
 
@@ -135,7 +135,7 @@ Os gráficos gerados durante a execução são salvos em `output/results/`:
 - `roc_curve_comparison.png`
 - `grafico_evolucao_3_fases.png`
 
-##  Tecnologias e Ambiente
+## 🛠️ Tecnologias e Ambiente
 
 ### Software
 - **TensorFlow/Keras 2.18.0**: Framework de Deep Learning
@@ -158,9 +158,6 @@ Os experimentos foram executados no Google Colab com as seguintes especificaçõ
 - **Backend**: CUDA 12.x
 - **cuDNN**: 8.9.x
 
-
-
 ## 👤 Autor
 
-Felipe Sudan Puc Minas
-
+Felipe Sudan, PUC Minas
